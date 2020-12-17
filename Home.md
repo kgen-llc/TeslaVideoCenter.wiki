@@ -37,8 +37,10 @@ From here, you can add more personal information about the event itself but also
 You can also create a combine video of you event !
 All the stream will be combine into one and ready for upload.
 The layout used is this one :
+<img src="./Assets/classic layout.svg">
 
-<<insert layout example >>
+
+
 
 
  
