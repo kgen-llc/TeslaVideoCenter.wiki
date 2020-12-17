@@ -15,9 +15,11 @@ You will need to copy everything from the USB drive used by your Tesla car into 
 It should give you something like :
 
 ![Finder view](Assets/finder.png)
+
 _on Apple Mac OS X_
 
 ![Windows view]()
+
 _on Microsoft Windows 10_
 
 Note: **you need to restart the application** after copying the video into the TeslaCam folder wihtin the Documents
