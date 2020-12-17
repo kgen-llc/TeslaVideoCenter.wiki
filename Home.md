@@ -22,7 +22,7 @@ _on Apple Mac OS X_
 
 _on Microsoft Windows 10_
 
-Note: **you need to restart the application** after copying the video into the TeslaCam folder wihtin the Documents
+Note: **you need to restart the application** after copying the video into the TeslaCam folder within the Documents
 
 # Let's ride !
 
@@ -45,16 +45,3 @@ All the stream will be combine into one and ready for upload.
 The layout used is this one :
 
 ![Classic layout](Assets/classic-layout.png)
-
-
-
-
-
- 
-
-
-
-
-
-
-
