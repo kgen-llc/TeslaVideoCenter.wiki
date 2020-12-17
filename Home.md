@@ -10,7 +10,7 @@ The first time you will be running the application, it will be quite empty:
 
 You will need to import the video from your Tesla USB drive into it.
 
-With version 20201, the import is manual.
+With version 2020.1, the import is manual.
 You will need to copy everything from the USB drive used by your Tesla car into the TeslaCam folder created for you into your document:
 It should give you something like :
 
@@ -18,7 +18,7 @@ It should give you something like :
 
 _on Apple Mac OS X_
 
-![Windows view]()
+![Windows view](Assets/explorer.png)
 
 _on Microsoft Windows 10_
 
