@@ -44,4 +44,4 @@ You can also create a combine video of you event !
 All the stream will be combine into one and ready for upload.
 The layout used is this one :
 
-![Classic layout](Assets/classic-layout.svg)
+![Classic layout](Assets/classic-layout.png)
