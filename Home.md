@@ -18,7 +18,7 @@ It should give you something like :
 
 _on Apple Mac OS X_
 
-![Windows view](Assets/explorer.png)
+![Windows view](Assets/windows-explorer.png)
 
 _on Microsoft Windows 10_
 
